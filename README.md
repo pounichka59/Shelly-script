@@ -4,7 +4,7 @@
  
 # Scripts pour modules Shelly
 
-J'ai réalisé ce script pour modules Shelly, relativement complet et modulable vous pouvez l'adapter selon votre besoin .  **je n'ai trouvé nulle part sur le Net le moindre exemple réellement complet de script Shelly, ni ici sur GitHub ni ailleurs !**  *(ni le constructeur sur son site officiel).*  Je ne doute pas que vous saurez donc apprécier ce partage  :-)
+J'ai réalisé ce script pour modules Shelly, partagé en accès libre à tous, relativement complet et modulable vous pouvez l'adapter selon votre besoin .  **je n'ai trouvé nulle part sur le Net le moindre exemple réellement complet de script Shelly, ni ici sur GitHub ni ailleurs !**  *(ni le constructeur sur son site officiel).*  Je ne doute pas que vous saurez donc apprécier ce partage  :-)
 
 **avantage:** possibilité d'orchestrer des interractions personnalisées entre différents éléments Shelly (capteurs, luminaires, télécommandes ...), ... aucun accès à internet n'est nécessaire, ni serveur local, les dispositifs communiquent directement sans intermédiaire (particularité Shelly par rapport aux produits d'autres fabriquants).
 
