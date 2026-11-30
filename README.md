@@ -2,7 +2,7 @@
 [![Mon portfolio](README/shelly_explore.jpg)](https://www.shelly.com/fr)
 
  
-# Scripts pour modules Shelly
+# Exemple de script complet pour modules SHELLY
 
 J'ai réalisé ce script pour modules Shelly, partagé en accès libre à tous, relativement complet et modulable vous pouvez l'adapter selon votre besoin .  **je n'ai trouvé nulle part sur le Net le moindre exemple réellement complet de script Shelly, ni ici sur GitHub ni ailleurs !**  *(ni le constructeur sur son site officiel).*  Je ne doute pas que vous saurez donc apprécier ce partage  :-)
 
