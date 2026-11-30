@@ -28,7 +28,7 @@ Contrairement à la totalité des produits concurrents, cette solution à la foi
 - Fonctionne sans accès Internet.  
 - Interactions entre les modules, chacun autonome.
 - compatibilité bluetooh + Wi-fi et pour certains modules vous disposez également d'un port ETH pour etre connecté à internet sans Wi-Fi, en utilisant un cable ethernet.
-- (liste à compléter !)...
+- le controle à distance par smartphone ou navigateur ( [site internet du cloud Shelly](https://control.shelly.cloud) ) reste disponible, mais secondaire et non bloquant pour l'utilisation ...
 
 ---
 
