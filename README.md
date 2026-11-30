@@ -34,7 +34,7 @@ Contrairement à la totalité des produits concurrents, cette solution à la foi
 
 ## Études personnalisées
 
-Je propose mes services pour études et réalisations en tous genre via mon :  [formulaire de contact](https://prestazur.fr/contact).
+Je propose mes services pour études et réalisations en tous genre, n'hésitez pas je répond aux messages (sauf démarches commerciales) :  [formulaire de contact](https://prestazur.fr/contact).
 
 ---
 
