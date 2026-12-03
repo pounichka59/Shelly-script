@@ -8,7 +8,7 @@ J'ai réalisé ce script pour modules Shelly, vous le trouverez ici en accès li
 
 **avantage d'un script sur des produits SHELLY:** possibilité d'organiser des interractions personnalisées très utiles entre différents modules Shelly (capteurs, luminaires, télécommandes ...), ... aucun accès à internet n'est nécessaire, ni serveur local...  les éléments communiquent directement sans intermédiaire (particularité Shelly par rapport aux produits d'autres fabriquants).
 
-Exemple d'utilisation: une porte ou une fenetre ouverte juste à coté d'un radiateur: l'alimentation du radiateur se désactive automatiquement ....    autre exemple: un clic sur une telecommande bouton, sans wifi ni internet un ensemble d'éclairages s'éteint, ou s'allume, ou change d'intensité, de couleur en particulier... aujourd'hui ce type de comportement n'est généralement possible que sous la condition que le matériel soit connecté à internet ou à un serveur local, la solution est ici et unique: un module  Shelly utilisant un script...
+Exemple d'utilisation: une porte ou une fenetre ouverte juste à coté d'un radiateur: l'alimentation du radiateur se désactive automatiquement ....    autre exemple: un clic sur une telecommande bouton, sans wifi ni internet un ensemble d'éclairages s'éteint, ou s'allume, change d'intensité, de couleur ... aujourd'hui avec les produits du marché ce type de comportement est conditionné sur un accès permanent connecté à internet (ou à un serveur local pour les bricoleurs), ... il existe une solution (unique): un module Shelly utilisant un script...
 
 ---
 
@@ -25,7 +25,7 @@ Une télécommande bouton ou un capteur ne dépend plus d'internet ni du wifi po
 
 Contrairement à la totalité des produits concurrents, cette solution à la fois:
 
-- Fonctionne sans accès Internet.  
+- Fonctionne sans accès Internet (internet facultatif, permet de controler à distance sur votre smartphone).  
 - Interactions entre les modules, chacun autonome.
 - compatibilité bluetooh + Wi-fi et pour certains modules vous disposez également d'un port ETH pour etre connecté à internet sans Wi-Fi, en utilisant un cable ethernet.
 - le controle à distance par smartphone ou navigateur ( [site internet du cloud Shelly](https://control.shelly.cloud) ) reste disponible, mais secondaire et non bloquant pour l'utilisation ...
