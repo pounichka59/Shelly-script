@@ -6,9 +6,9 @@
 
 J'ai réalisé ce script pour modules Shelly, vous le trouverez ici en accès libre. Complet lisible et modulable (non réalisé par ia qui ne sait pas faire), reprenez le contenu de ce fichier et adaptez-le librement selon vos besoins . **je précise que n'ai trouvé nulle part sur le Net le moindre exemple réellement complet ou évolutif d'un script Shelly, ni ici sur GitHub ni ailleurs !**  *(ni le constructeur sur son site officiel).*  vous apprécierez surement ce partage, profitez en et partagez !
 
-**avantage:** possibilité d'orchestrer des interractions personnalisées entre différents éléments Shelly (capteurs, luminaires, télécommandes ...), ... aucun accès à internet n'est nécessaire, ni serveur local, les dispositifs communiquent directement sans intermédiaire (particularité Shelly par rapport aux produits d'autres fabriquants).
+**avantage d'un script sur des produits SHELLY:** possibilité d'organiser des interractions personnalisées très utiles entre différents modules Shelly (capteurs, luminaires, télécommandes ...), ... aucun accès à internet n'est nécessaire, ni serveur local...  les éléments communiquent directement sans intermédiaire (particularité Shelly par rapport aux produits d'autres fabriquants).
 
-exemple d'utilisation: une porte ou une fenetre ouverte juste à coté d'un radiateur: l'alimentation du radiateur se désactive automatiquement ....    autre exemple: un clic sur une telecommande bouton, sans wifi ni internet un ensemble d'éclairages s'éteint, ou s'allume, ou change d'intensité, de couleur en particulier... aujourd'hui ce type de comportement n'est généralement possible que sous la condition que le matériel soit connecté à internet ou à un serveur local, la solution est ici et unique: un module  Shelly utilisant un script...
+Exemple d'utilisation: une porte ou une fenetre ouverte juste à coté d'un radiateur: l'alimentation du radiateur se désactive automatiquement ....    autre exemple: un clic sur une telecommande bouton, sans wifi ni internet un ensemble d'éclairages s'éteint, ou s'allume, ou change d'intensité, de couleur en particulier... aujourd'hui ce type de comportement n'est généralement possible que sous la condition que le matériel soit connecté à internet ou à un serveur local, la solution est ici et unique: un module  Shelly utilisant un script...
 
 ---
 
